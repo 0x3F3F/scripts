@@ -80,7 +80,7 @@ def	SetupShareDictionaries(currDict, shareDictMultiAss, shareDictGrowth, shareDi
 	shareDictGrowth['BATS.L']  =  ['BATS',	'British American Tobacco',			'GBX',		0,		5530,			NO_TARGET_PRICE ]
 	shareDictGrowth['IMB.L']  =  ['IMB',	'Imperial Brands',					'GBX',		0,		3300,			NO_TARGET_PRICE ]
 	shareDictGrowth['DGE.L']   =  ['DGE',	'Deigeo',							'GBX',		0,		4036,			NO_TARGET_PRICE ] 
-	shareDictGrowth['RCO.PA']  =  ['RCO',	'Remy',								'EUR',		1,		210,			NO_TARGET_PRICE ]
+	#shareDictGrowth['RCO.PA']  =  ['RCO',	'Remy',								'EUR',		1,		210,			NO_TARGET_PRICE ]
 	#shareDictGrowth['BGS.L']   =  ['BGS',	'Shin Nippon',						'GBX',		1,		270,			NO_TARGET_PRICE]
 	shareDictGrowth['LSEG.L']  =  ['LSEG',	'Metal Tiger',						'GBX',		0,		12185,			NO_TARGET_PRICE] 
 	shareDictGrowth['ASX.AX']  =  ['ASX',	'ASX',								'AUD',		1,		92.9,			NO_TARGET_PRICE ]
@@ -131,6 +131,7 @@ def	SetupShareDictionaries(currDict, shareDictMultiAss, shareDictGrowth, shareDi
 	#shareDictGrowth['RGLD']     =  ['RuGLD',	'Royal Gold',					'USD',		2,		146,			NO_TARGET_PRICE]
 	#shareDictGrowth['HSHP']    =  ['HSHP',	'HSHP',								'USD',		2,		9.49,			NO_TARGET_PRICE]
 	shareDictGrowth['VALT.L']   =  ['VALT',	'VALT',								'GBP',		0,		5520,			NO_TARGET_PRICE]
+	shareDictGrowth['SPDM.L']   =  ['SPDM',	'SPDM',								'GBP',		0,		6400,			NO_TARGET_PRICE]
 	#shareDictGrowth['RGLD']    =  ['RGLD',	'Royal Gold',				'USD',		2,		302,			NO_TARGET_PRICE]
 	#shareDictGrowth['PYPL']		=  ['PYPL',	'paypal',							'USD',		2,		307,			NO_TARGET_PRICE]
 
