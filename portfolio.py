@@ -92,7 +92,7 @@ def	SetupShareDictionaries(currDict, shareDictMultiAss, shareDictGrowth, shareDi
 	#shareDictGrowth['SDRL']     =  ['SDRL',	'Seadrill',							'USD',		2,		54.84,			NO_TARGET_PRICE]
 	#shareDictGrowth['VAL']     =  ['VAL',	'Valaris',							'USD',		2,		80,				NO_TARGET_PRICE]
 	shareDictGrowth['NE']     =  ['NE',		'Noble',							'USD',		2,		53.44,				NO_TARGET_PRICE]
-	shareDictGrowth['BORR']    =  ['BORR',	'Borr Drilling',					'USD',		2,		8.78,			NO_TARGET_PRICE]
+	#shareDictGrowth['BORR']    =  ['BORR',	'Borr Drilling',					'USD',		2,		8.78,			NO_TARGET_PRICE]
 	shareDictGrowth['HBR.L']   =  ['HBR',	'Harbour Energy',					'GBX',		0,		512,			NO_TARGET_PRICE]
 	shareDictGrowth['STO.AX']   =  ['STO',	'Santos',							'AUD',		2,		8.5,			NO_TARGET_PRICE]
 	#shareDictGrowth['TOU.TO']     =  ['TOU',	'Tourmaline',					'CAD',		2,		81.2,			NO_TARGET_PRICE]
